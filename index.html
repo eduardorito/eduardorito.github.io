@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suite de Herramientas Fiscales SAT & Contabilidad México 2026</title>
-    <meta name="description" content="Portal gratuito de utilidades fiscales en México: Lector de comprobantes XML/TXT CFDI 4.0, Calculadora de ISR 2026, Calculadora de Nómina Integral y Retenciones ISR/IVA con procesamiento masivo en Excel.">
+    <title>Portal Fiscal México 2026 | Calculadoras SAT, Directorio de Oficinas y Guías CFDI</title>
+    <meta name="description" content="Portal integral de herramientas fiscales y consulta SAT en México 2026: Lector XML CFDI 4.0, Calculadoras de ISR, Nómina y Retenciones, Directorio de Oficinas SAT, Catálogos Oficiales y Guías de Trámites.">
     <link rel="canonical" href="https://eduardorito.github.io/">
     
     <!-- Tailwind CSS CDN -->
@@ -41,6 +41,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8697334409468964" crossorigin="anonymous"></script>
 
     <style>
+        html { scroll-behavior: smooth; }
         body {
             font-family: 'Inter', sans-serif;
             background-color: #080c14;
@@ -51,7 +52,7 @@
             background-attachment: fixed;
         }
         .glass-panel {
-            background: rgba(15, 23, 42, 0.75);
+            background: rgba(15, 23, 42, 0.78);
             backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
@@ -70,216 +71,427 @@
                     <h1 class="font-bold text-base sm:text-lg bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-blue-400">
                         Tax & Fiscal Tools Pro
                     </h1>
-                    <p class="text-[11px] text-slate-400 font-medium hidden sm:block">Suite Contable y Fiscal CFDI 4.0 · LISR · IMSS</p>
+                    <p class="text-[11px] text-slate-400 font-medium hidden sm:block">Portal de Consulta Fiscal, Trámites SAT y Calculadoras 2026</p>
                 </div>
             </div>
 
             <!-- Navegación Principal -->
-            <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                <a href="https://eduardorito.github.io/lector-xml-sat/" class="px-3 py-1.5 rounded-lg bg-slate-800/80 text-slate-300 hover:text-cyan-400 border border-slate-700/60 transition-all">
-                    Lector XML
+            <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs font-semibold">
+                <a href="#herramientas" class="px-2.5 py-1.5 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyan-400 border border-slate-700/60 transition-all">
+                    Herramientas
                 </a>
-                <a href="https://eduardorito.github.io/calculadora-isr/" class="px-3 py-1.5 rounded-lg bg-slate-800/80 text-slate-300 hover:text-cyan-400 border border-slate-700/60 transition-all">
-                    Calc. ISR
+                <a href="#directorio-sat" class="px-2.5 py-1.5 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyan-400 border border-slate-700/60 transition-all">
+                    Oficinas SAT
                 </a>
-                <a href="https://eduardorito.github.io/calculado-nomina.html" class="px-3 py-1.5 rounded-lg bg-slate-800/80 text-slate-300 hover:text-cyan-400 border border-slate-700/60 transition-all">
-                    Nómina
+                <a href="#catalogos-cfdi" class="px-2.5 py-1.5 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyan-400 border border-slate-700/60 transition-all">
+                    Catálogos CFDI
                 </a>
-                <a href="https://eduardorito.github.io/retenciones-sat/" class="px-3 py-1.5 rounded-lg bg-slate-800/80 text-slate-300 hover:text-cyan-400 border border-slate-700/60 transition-all">
-                    Retenciones
+                <a href="#guias-tramites" class="px-2.5 py-1.5 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyan-400 border border-slate-700/60 transition-all">
+                    Guías y Citas
                 </a>
-                <a href="https://buymeacoffee.com/eduardorito" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/30 hover:bg-amber-500/20 transition-all flex items-center gap-1.5">
-                    <i class="fa-solid fa-mug-hot"></i> <span>Invítame un café</span>
+                <a href="https://buymeacoffee.com/eduardorito" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/30 hover:bg-amber-500/20 transition-all flex items-center gap-1.5">
+                    <i class="fa-solid fa-mug-hot"></i> <span class="hidden md:inline">Invítame un café</span>
                 </a>
             </nav>
         </div>
     </header>
 
     <!-- Main Container -->
-    <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-10">
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-12">
 
         <!-- Hero Title -->
-        <section class="text-center space-y-4 max-w-3xl mx-auto pt-4">
-            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
-                Legislación Fiscal México 2026 · 100% Client-Side
+        <section class="text-center space-y-4 max-w-4xl mx-auto pt-2">
+            <span class="inline-block px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+                Información Fiscal Actualizada 2026 · México
             </span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Plataforma Web de Utilidades Fiscales para México</h2>
-            <p class="text-slate-400 text-sm leading-relaxed">
-                Herramientas gratuitas de alto rendimiento diseñadas para contadores, auxiliares administrativos, encargados de nómina y contribuyentes. Todos los procesos se ejecutan localmente en la memoria de tu navegador para proteger la confidencialidad de tus datos.
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                Calculadoras Fiscales, Directorio de Oficinas SAT y Guías de Trámites en México
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Bienvenido al portal informativo y operativo para contribuyentes, contadores y administradores de nómina en México. Aquí encontrarás herramientas gratuitas de procesamiento local, el directorio de módulos de atención del Servicio de Administración Tributaria (SAT), catálogos oficiales del Anexo 20 (CFDI 4.0) y guías prácticas paso a paso para cumplir con tus obligaciones fiscales.
             </p>
         </section>
 
-        <!-- Tarjetas Principales de Selección (4 Herramientas) -->
-        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Lector XML SAT -->
-            <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-cyan-500/50 transition-all">
-                <div class="space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-2xl border border-cyan-500/20">
-                        <i class="fa-solid fa-file-code"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white">Lector de Facturas XML & TXT CFDI</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        Analiza comprobantes fiscales digitales CFDI 3.3, 4.0 y metadatos masivos TXT del SAT. Visualiza importes, retenciones, impuestos, recibos de nómina y genera versiones en PDF con QR oficial.
-                    </p>
-                </div>
-                <a href="https://eduardorito.github.io/lector-xml-sat/" class="w-full py-3 rounded-xl bg-cyan-500/20 text-cyan-300 font-bold text-xs text-center border border-cyan-500/30 hover:bg-cyan-500/30 transition-all block">
-                    Abrir Lector XML SAT <i class="fa-solid fa-arrow-right ml-1"></i>
-                </a>
+        <!-- SECCIÓN 1: HERRAMIENTAS INTERACTIVAS -->
+        <section id="herramientas" class="space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-toolbox text-cyan-400"></i> Herramientas Fiscales y Contables Gratuitas
+                </h3>
+                <span class="text-xs text-slate-400 hidden sm:inline">Procesamiento 100% local en tu navegador</span>
             </div>
 
-            <!-- Calculadora ISR -->
-            <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-blue-500/50 transition-all">
-                <div class="space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-2xl border border-blue-500/20">
-                        <i class="fa-solid fa-calculator"></i>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Lector XML SAT -->
+                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-cyan-500/50 transition-all">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-2xl border border-cyan-500/20">
+                            <i class="fa-solid fa-file-code"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Lector de Facturas XML & TXT CFDI</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Analiza comprobantes fiscales digitales CFDI 3.3, 4.0 y metadatos masivos TXT del SAT. Visualiza importes, retenciones, impuestos, recibos de nómina y genera versiones en PDF con QR oficial.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white">Calculadora ISR 2026 & Masivo Excel</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        Determina la retención de Impuesto Sobre la Renta con las tarifas oficiales vigentes LISR 2026. Permite cálculo directo, despeje inverso de Neto a Bruto y procesamiento masivo desde Excel.
-                    </p>
+                    <a href="https://eduardorito.github.io/lector-xml-sat/" class="w-full py-3 rounded-xl bg-cyan-500/20 text-cyan-300 font-bold text-xs text-center border border-cyan-500/30 hover:bg-cyan-500/30 transition-all block">
+                        Abrir Lector XML SAT <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
                 </div>
-                <a href="https://eduardorito.github.io/calculadora-isr/" class="w-full py-3 rounded-xl bg-blue-500/20 text-blue-300 font-bold text-xs text-center border border-blue-500/30 hover:bg-blue-500/30 transition-all block">
-                    Abrir Calculadora ISR <i class="fa-solid fa-arrow-right ml-1"></i>
-                </a>
-            </div>
 
-            <!-- Calculadora de Nómina Integral -->
-            <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-purple-500/50 transition-all">
-                <div class="space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl border border-purple-500/20">
-                        <i class="fa-solid fa-users-gear"></i>
+                <!-- Calculadora ISR -->
+                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-blue-500/50 transition-all">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-2xl border border-blue-500/20">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Calculadora ISR 2026 & Masivo Excel</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Determina la retención de Impuesto Sobre la Renta con las tarifas oficiales vigentes LISR 2026. Permite cálculo directo, despeje inverso de Neto a Bruto y procesamiento masivo desde Excel.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white">Calculadora de Nómina Integral</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        Calcula nóminas masivas desde Excel partiendo del SBC hacia SD y Base Gravable. Determina ISR 2026, Subsidio al Empleo, Cuota Obrera IMSS y Sueldo Neto con reporte ejecutivo en PDF.
-                    </p>
+                    <a href="https://eduardorito.github.io/calculadora-isr/" class="w-full py-3 rounded-xl bg-blue-500/20 text-blue-300 font-bold text-xs text-center border border-blue-500/30 hover:bg-blue-500/30 transition-all block">
+                        Abrir Calculadora ISR <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
                 </div>
-                <a href="https://eduardorito.github.io/calculado-nomina.html" class="w-full py-3 rounded-xl bg-purple-500/20 text-purple-300 font-bold text-xs text-center border border-purple-500/30 hover:bg-purple-500/30 transition-all block">
-                    Abrir Calculadora Nómina <i class="fa-solid fa-arrow-right ml-1"></i>
-                </a>
-            </div>
 
-            <!-- Calculadora de Retenciones -->
-            <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-emerald-500/50 transition-all">
-                <div class="space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-2xl border border-emerald-500/20">
-                        <i class="fa-solid fa-percent"></i>
+                <!-- Calculadora de Nómina Integral -->
+                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-purple-500/50 transition-all">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl border border-purple-500/20">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Calculadora de Nómina Integral</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Calcula nóminas masivas desde Excel partiendo del SBC hacia SD y Base Gravable. Determina ISR 2026, Subsidio al Empleo, Cuota Obrera IMSS y Sueldo Neto con reporte ejecutivo en PDF.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white">Calculadora de Retenciones Fiscales</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        Calcula retenciones de ISR e IVA para RESICO, Honorarios, Arrendamiento y Fletes. Permite desglose directo, cálculo inverso desde Neto y procesamiento masivo desde Microsoft Excel.
-                    </p>
+                    <a href="https://eduardorito.github.io/calculado-nomina.html" class="w-full py-3 rounded-xl bg-purple-500/20 text-purple-300 font-bold text-xs text-center border border-purple-500/30 hover:bg-purple-500/30 transition-all block">
+                        Abrir Calculadora Nómina <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
                 </div>
-                <a href="https://eduardorito.github.io/retenciones-sat/" class="w-full py-3 rounded-xl bg-emerald-500/20 text-emerald-300 font-bold text-xs text-center border border-emerald-500/30 hover:bg-emerald-500/30 transition-all block">
-                    Abrir Retenciones SAT <i class="fa-solid fa-arrow-right ml-1"></i>
-                </a>
+
+                <!-- Calculadora de Retenciones -->
+                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-emerald-500/50 transition-all">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-2xl border border-emerald-500/20">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Calculadora de Retenciones Fiscales</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Calcula retenciones de ISR e IVA para RESICO, Honorarios, Arrendamiento y Fletes. Permite desglose directo, cálculo inverso desde Neto y procesamiento masivo desde Microsoft Excel.
+                        </p>
+                    </div>
+                    <a href="https://eduardorito.github.io/retenciones-sat/" class="w-full py-3 rounded-xl bg-emerald-500/20 text-emerald-300 font-bold text-xs text-center border border-emerald-500/30 hover:bg-emerald-500/30 transition-all block">
+                        Abrir Retenciones SAT <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
             </div>
         </section>
 
-        <!-- Bloque de Texto Normativo -->
-        <article class="glass-panel rounded-2xl p-6 sm:p-8 space-y-6 text-xs text-slate-300 leading-relaxed">
-            <h3 class="text-lg font-bold text-white border-b border-slate-800 pb-3 flex items-center gap-2">
-                <i class="fa-solid fa-book-bookmark text-cyan-400"></i> Guías Fiscales y Normativa SAT en México 2026
-            </h3>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="space-y-2">
-                    <h4 class="font-bold text-cyan-400 text-sm">1. Estructura y Validación del CFDI 4.0</h4>
-                    <p>
-                        El Comprobante Fiscal Digital por Internet (CFDI) versión 4.0 es el esquema obligatorio de facturación electrónica en México. Esta norma requiere la validación del código postal del domicilio fiscal, el régimen fiscal del emisor y receptor, así como el desglose explícito de los objetos de impuesto en cada concepto o partida presupuestal.
+        <!-- SECCIÓN 2: DIRECTORIO DE OFICINAS Y MÓDULOS DEL SAT POR ESTADO -->
+        <section id="directorio-sat" class="glass-panel rounded-2xl p-6 sm:p-8 space-y-6">
+            <div class="border-b border-slate-800 pb-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-building-columns text-cyan-400"></i> Directorio de Oficinas y Módulos del SAT en México
+                    </h3>
+                    <p class="text-xs text-slate-400 mt-1">
+                        Consulta ubicaciones principales de las Administraciones Desconcentradas de Servicios al Contribuyente (ADSC), horarios de atención y teléfonos oficiales.
                     </p>
                 </div>
-
-                <div class="space-y-2">
-                    <h4 class="font-bold text-cyan-400 text-sm">2. Mecánica de Retención del ISR e IVA (RESICO y Honorarios)</h4>
-                    <p>
-                        En el Régimen Simplificado de Confianza (RESICO) para Personas Físicas que presten servicios o enajenen bienes a Personas Morales, la Ley del ISR establece una retención fija del 1.25% sobre el subtotal, sin incluir el IVA. Para servicios profesionales independientes y arrendamiento aplica la retención del 10% de ISR y las dos terceras partes del IVA trasladado, mientras que en autotransporte terrestre de carga aplica el 4% de retención de IVA.
-                    </p>
-                </div>
-
-                <div class="space-y-2">
-                    <h4 class="font-bold text-cyan-400 text-sm">3. Determinación Tarifaria de ISR y Cuotas Obreras IMSS</h4>
-                    <p>
-                        El cálculo del impuesto sobre la renta por salarios y conceptos asimilados se realiza aplicando las tablas progresivas del Artículo 96 de la LISR 2026, considerando el límite inferior, el excedente sujeto a tasa marginal, la cuota fija y el acreditamiento del Subsidio para el Empleo vigente. Complementariamente, en nómina se determinan las cuotas obreras IMSS sobre el Salario Base de Cotización (SBC) y los factores de integración por antigüedad conforme a la Ley Federal del Trabajo.
-                    </p>
-                </div>
-
-                <div class="space-y-2">
-                    <h4 class="font-bold text-cyan-400 text-sm">4. Protección de Datos y Procesamiento en Cliente</h4>
-                    <p>
-                        Para dar cumplimiento a los lineamientos de ciberseguridad y confidencialidad fiscal, nuestras herramientas procesan los documentos XML, TXT y libros de Excel 100% mediante lógica en memoria en el navegador cliente (JavaScript V8 y Web Crypto API), previniendo cualquier filtración de información financiera o nómina a servidores externos.
-                    </p>
+                <div class="w-full md:w-72">
+                    <input type="text" id="filtroEstadoSat" onkeyup="filtrarOficinasSat()" placeholder="Filtrar por estado o ciudad..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-400">
                 </div>
             </div>
 
-            <!-- Preguntas Frecuentes de la Suite -->
-            <div class="pt-4 border-t border-slate-800 space-y-4">
-                <h4 class="text-white font-bold text-base">Preguntas Frecuentes sobre el Portal Fiscal</h4>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800/80 space-y-1.5">
-                        <h5 class="font-bold text-slate-200">¿Los cálculos y archivos subidos se guardan en algún servidor?</h5>
-                        <p class="text-slate-400">No. Todas las herramientas funcionan sin base de datos remota: al cerrar o recargar la pestaña de tu navegador, la información procesada se libera automáticamente de la memoria RAM de tu equipo.</p>
+            <!-- Información General de Atención -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-4 space-y-1">
+                    <span class="text-cyan-400 font-bold block"><i class="fa-regular fa-clock mr-1"></i> Horario General de Módulos</span>
+                    <p class="text-slate-300">Lunes a Jueves: <strong>08:30 a 16:00 hrs.</strong></p>
+                    <p class="text-slate-300">Viernes: <strong>08:30 a 15:00 hrs.</strong> (Requiere cita previa).</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-4 space-y-1">
+                    <span class="text-emerald-400 font-bold block"><i class="fa-solid fa-phone-volume mr-1"></i> MarcaSAT (Orientación Telefónica)</span>
+                    <p class="text-slate-300">Desde México: <strong class="font-mono text-white">55 627 22 728</strong></p>
+                    <p class="text-slate-400">Lunes a Viernes de 09:00 a 18:00 hrs. (Hora del Centro).</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-4 space-y-1">
+                    <span class="text-amber-400 font-bold block"><i class="fa-solid fa-calendar-check mr-1"></i> Portal Oficial de Citas SAT</span>
+                    <p class="text-slate-300">Agenda tu cita gratuita en <strong>citas.sat.gob.mx</strong>.</p>
+                    <p class="text-slate-400">Si no hay disponibilidad inmediata, activa la <em>Fila Virtual</em>.</p>
+                </div>
+            </div>
+
+            <!-- Tabla de Oficinas Principales por Entidad Federativa -->
+            <div class="overflow-x-auto rounded-xl border border-slate-800">
+                <table class="w-full text-left text-xs text-slate-300">
+                    <thead class="bg-slate-900 text-slate-400 uppercase border-b border-slate-800">
+                        <tr>
+                            <th class="p-3">Estado</th>
+                            <th class="p-3">Sede / Módulo Principal</th>
+                            <th class="p-3">Dirección de Referencia</th>
+                            <th class="p-3">Trámites Disponibles</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaOficinasSat" class="divide-y divide-slate-800/70 bg-slate-950/30">
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Aguascalientes</td>
+                            <td class="p-3 font-semibold text-white">ADSC Aguascalientes</td>
+                            <td class="p-3">Chichimeco núm. 119, Col. San Luis, C.P. 20250, Aguascalientes, Ags.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Baja California</td>
+                            <td class="p-3 font-semibold text-white">ADSC Tijuana / Mexicali</td>
+                            <td class="p-3">Fuerza Aérea Mexicana s/n, Col. Centro Urbano 70-76, Tijuana, B.C.</td>
+                            <td class="p-3">e.firma, RFC, Cambios de Domicilio</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Ciudad de México</td>
+                            <td class="p-3 font-semibold text-white">ADSC Centro / Sur / Norte / Oriente</td>
+                            <td class="p-3">Av. Paseo de la Reforma núm. 10, Col. Tabacalera, Cuauhtémoc, CDMX.</td>
+                            <td class="p-3">Todos los trámites presenciales y orientación</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Chiapas</td>
+                            <td class="p-3 font-semibold text-white">ADSC Tuxtla Gutiérrez</td>
+                            <td class="p-3">Calle Segunda Oriente Norte núm. 227, Col. Centro, Tuxtla Gutiérrez, Chis.</td>
+                            <td class="p-3">e.firma, Inscripción RFC, Contraseña</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Chihuahua</td>
+                            <td class="p-3 font-semibold text-white">ADSC Chihuahua / Cd. Juárez</td>
+                            <td class="p-3">Calle Pino núm. 430, Col. Nombre de Dios, C.P. 31110, Chihuahua, Chih.</td>
+                            <td class="p-3">e.firma, RFC, Actualización fiscal</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Estado de México</td>
+                            <td class="p-3 font-semibold text-white">ADSC Naucalpan / Toluca / Ecatepec</td>
+                            <td class="p-3">Sor Juana Inés de la Cruz núm. 22, Col. Centro, Tlalnepantla, Edo. Méx.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Guanajuato</td>
+                            <td class="p-3 font-semibold text-white">ADSC León / Irapuato / Celaya</td>
+                            <td class="p-3">Blvd. Campestre núm. 55, Col. La Florida, C.P. 37190, León, Gto.</td>
+                            <td class="p-3">e.firma, RFC, Atención a Personas Morales</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Jalisco</td>
+                            <td class="p-3 font-semibold text-white">ADSC Guadalajara Sur / Zapopan</td>
+                            <td class="p-3">Av. Lázaro Cárdenas núm. 2305, Col. Las Torres, Guadalajara, Jal.</td>
+                            <td class="p-3">Todos los trámites presenciales y orientación</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Nuevo León</td>
+                            <td class="p-3 font-semibold text-white">ADSC Monterrey / Guadalupe / San Pedro</td>
+                            <td class="p-3">Av. Pino Suárez núm. 790 Sur, Col. Centro, C.P. 64000, Monterrey, N.L.</td>
+                            <td class="p-3">Todos los trámites presenciales y orientación</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Oaxaca</td>
+                            <td class="p-3 font-semibold text-white">ADSC Oaxaca de Juárez</td>
+                            <td class="p-3">Calle García Vigil núm. 709, Col. Centro, C.P. 68000, Oaxaca de Juárez, Oax.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Puebla</td>
+                            <td class="p-3 font-semibold text-white">ADSC Puebla Norte / Sur (Angelópolis)</td>
+                            <td class="p-3">Lateral Recta a Cholula núm. 103, Col. Ex-Hacienda Zavaleta, Puebla, Pue.</td>
+                            <td class="p-3">e.firma, RFC, Atención a Personas Morales</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Querétaro</td>
+                            <td class="p-3 font-semibold text-white">ADSC Querétaro</td>
+                            <td class="p-3">Calle Ignacio Allende Sur núm. 8, Col. Centro, C.P. 76000, Querétaro, Qro.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Quintana Roo</td>
+                            <td class="p-3 font-semibold text-white">ADSC Cancún / Chetumal / Playa del Carmen</td>
+                            <td class="p-3">Av. Bonampak esq. Nichupté, Supermanzana 8, C.P. 77504, Cancún, Q. Roo.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Veracruz</td>
+                            <td class="p-3 font-semibold text-white">ADSC Veracruz / Xalapa / Coatzacoalcos</td>
+                            <td class="p-3">Av. Paseo de la Niña núm. 150, Fracc. Las Américas, Boca del Río, Ver.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-cyan-400">Yucatán</td>
+                            <td class="p-3 font-semibold text-white">ADSC Mérida</td>
+                            <td class="p-3">Calle 8 núm. 317 por 1 y 1-B, Fracc. Gonzalo Guerrero, C.P. 97118, Mérida, Yuc.</td>
+                            <td class="p-3">e.firma, RFC, Constancia, Sala de Internet</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CATÁLOGOS OFICIALES CFDI 4.0 (ANEXO 20 SAT) -->
+        <section id="catalogos-cfdi" class="glass-panel rounded-2xl p-6 sm:p-8 space-y-6 text-xs text-slate-300">
+            <div class="border-b border-slate-800 pb-4">
+                <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-table-list text-blue-400"></i> Catálogos Oficiales CFDI 4.0 (Anexo 20 SAT)
+                </h3>
+                <p class="text-slate-400 mt-1">
+                    Referencia rápida de claves obligatorias para la emisión y validación de facturas electrónicas, recibos de nómina y complementos de pago en 2026.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Catálogo Regímenes Fiscales -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-cyan-400 text-sm">Claves de Régimen Fiscal más utilizadas (c_RegimenFiscal)</h4>
+                    <div class="overflow-x-auto rounded-xl border border-slate-800">
+                        <table class="w-full text-left">
+                            <thead class="bg-slate-900 text-slate-400 uppercase">
+                                <tr>
+                                    <th class="p-2.5">Clave</th>
+                                    <th class="p-2.5">Descripción del Régimen</th>
+                                    <th class="p-2.5">Aplica</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800/60 bg-slate-950/30">
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">601</td><td class="p-2.5">General de Ley Personas Morales</td><td class="p-2.5">PM</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">603</td><td class="p-2.5">Personas Morales con Fines no Lucrativos</td><td class="p-2.5">PM</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">605</td><td class="p-2.5">Sueldos y Salarios e Ingresos Asimilados a Salarios</td><td class="p-2.5">PF</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">606</td><td class="p-2.5">Arrendamiento</td><td class="p-2.5">PF</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">612</td><td class="p-2.5">Personas Físicas con Actividades Empresariales y Profesionales</td><td class="p-2.5">PF</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">616</td><td class="p-2.5">Sin obligaciones fiscales</td><td class="p-2.5">PF</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">625</td><td class="p-2.5">Actividades Empresariales con ingresos vía Plataformas Tecnológicas</td><td class="p-2.5">PF</td></tr>
+                                <tr><td class="p-2.5 font-mono text-cyan-400 font-bold">626</td><td class="p-2.5">Régimen Simplificado de Confianza (RESICO)</td><td class="p-2.5">PF / PM</td></tr>
+                            </tbody>
+                        </table>
                     </div>
-                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800/80 space-y-1.5">
-                        <h5 class="font-bold text-slate-200">¿Las herramientas tienen algún costo o límite de uso?</h5>
-                        <p class="text-slate-400">El acceso a todas las calculadoras, lectores XML/TXT y exportadores a Excel y PDF es completamente gratuito, sin registros obligatorios ni límites de filas o comprobantes.</p>
+                </div>
+
+                <!-- Catálogo Usos de CFDI y Formas de Pago -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-emerald-400 text-sm">Claves de Uso de CFDI y Formas de Pago (c_UsoCFDI / c_FormaPago)</h4>
+                    <div class="overflow-x-auto rounded-xl border border-slate-800">
+                        <table class="w-full text-left">
+                            <thead class="bg-slate-900 text-slate-400 uppercase">
+                                <tr>
+                                    <th class="p-2.5">Clave</th>
+                                    <th class="p-2.5">Concepto / Uso en Facturación</th>
+                                    <th class="p-2.5">Catálogo</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800/60 bg-slate-950/30">
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">G01</td><td class="p-2.5">Adquisición de mercancías</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">G03</td><td class="p-2.5">Gastos en general</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">D01</td><td class="p-2.5">Honorarios médicos, dentales y gastos hospitalarios</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">S01</td><td class="p-2.5">Sin efectos fiscales (Público en general / Sin deducción)</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">CP01</td><td class="p-2.5">Pagos (Obligatorio en Complemento de Recepción de Pagos)</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-emerald-400 font-bold">CN01</td><td class="p-2.5">Nómina (Obligatorio en Recibos de Nómina CFDI 4.0)</td><td class="p-2.5">Uso CFDI</td></tr>
+                                <tr><td class="p-2.5 font-mono text-amber-400 font-bold">01 / 03</td><td class="p-2.5">01 Efectivo · 03 Transferencia electrónica de fondos</td><td class="p-2.5">Forma Pago</td></tr>
+                                <tr><td class="p-2.5 font-mono text-amber-400 font-bold">99</td><td class="p-2.5">Por definir (Se usa cuando el Método de Pago es PPD)</td><td class="p-2.5">Forma Pago</td></tr>
+                            </tbody>
+                        </table>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: GUÍAS PRÁCTICAS DE TRÁMITES SAT Y CALENDARIO FISCAL -->
+        <article id="guias-tramites" class="glass-panel rounded-2xl p-6 sm:p-8 space-y-8 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <div class="border-b border-slate-800 pb-4">
+                <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-book-open-reader text-purple-400"></i> Guías Prácticas de Trámites SAT y Calendario de Obligaciones 2026
+                </h3>
+                <p class="text-xs text-slate-400 mt-1">
+                    Manual paso a paso para gestionar trámites digitales, requisitos presenciales y fechas límite de declaración en México.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Guía 1 -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-cyan-400 text-base">1. ¿Cómo tramitar o renovar la e.firma (Firma Electrónica)?</h4>
+                    <p class="text-slate-400">
+                        La <strong class="text-slate-200">e.firma</strong> es un conjunto de archivos cifrados (<span class="font-mono text-cyan-300">.cer</span> y <span class="font-mono text-cyan-300">.key</span>) con la misma validez jurídica que una firma autógrafa. Tiene vigencia de 4 años.
+                    </p>
+                    <ul class="list-disc pl-5 space-y-1.5 text-slate-400">
+                        <li><strong class="text-slate-200">Si está vigente o venció hace menos de 1 año (Personas Físicas):</strong> Puedes renovarla por internet a través de <em>SAT ID</em> y el portal <em>Certifica</em> sin acudir a oficinas.</li>
+                        <li><strong class="text-slate-200">Primera vez o vencida hace más de 1 año:</strong> Agenda cita en <em>citas.sat.gob.mx</em> bajo el servicio "e.firma Personas Físicas". Lleva memoria USB nueva, identificación oficial vigente (INE o pasaporte), CURP certificada y comprobante de domicilio no mayor a 3 meses.</li>
+                    </ul>
+                </div>
+
+                <!-- Guía 2 -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-cyan-400 text-base">2. Cómo obtener la Constancia de Situación Fiscal (CSF)</h4>
+                    <p class="text-slate-400">
+                        La Constancia de Situación Fiscal contiene tu RFC, CURP, régimen fiscal, actividades económicas y código postal fiscal necesario para que te emitan facturas CFDI 4.0 correctamente.
+                    </p>
+                    <ul class="list-disc pl-5 space-y-1.5 text-slate-400">
+                        <li><strong class="text-slate-200">Con Contraseña o e.firma:</strong> Ingresa al portal del SAT ➔ Otros trámites y servicios ➔ Genera tu Constancia de Situación Fiscal.</li>
+                        <li><strong class="text-slate-200">Sin Contraseña (vía SAT ID):</strong> Entra a <em>satid.sat.gob.mx</em>, captura tu RFC a 13 posiciones, correo electrónico, número celular, adjunta tu INE por ambos lados y graba el video de validación de identidad. Recibirás tu constancia en PDF en un plazo máximo de 5 días hábiles.</li>
+                    </ul>
+                </div>
+
+                <!-- Guía 3 -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-cyan-400 text-base">3. Calendario de Obligaciones Fiscales Mensuales</h4>
+                    <p class="text-slate-400">
+                        De acuerdo con el Código Fiscal de la Federación y las leyes de ISR e IVA, los contribuyentes deben presentar sus declaraciones periódicas a más tardar el <strong class="text-white">día 17 del mes inmediato posterior</strong> al período que corresponda (con días adicionales según el sexto dígito numérico del RFC):
+                    </p>
+                    <ul class="list-disc pl-5 space-y-1.5 text-slate-400">
+                        <li><strong class="text-slate-200">Pagos Provisionales de ISR y Definitivos de IVA:</strong> Declaración mensual de ingresos cobrados, deducciones autorizadas y acreditamiento de IVA.</li>
+                        <li><strong class="text-slate-200">Entero de Retenciones:</strong> Pago de ISR retenido por sueldos y salarios, asimilados, honorarios, arrendamiento y RESICO.</li>
+                        <li><strong class="text-slate-200">DIOT (Declaración Informativa de Operaciones con Terceros):</strong> Se presenta a más tardar el último día del mes siguiente reportando el IVA pagado a proveedores.</li>
+                    </ul>
+                </div>
+
+                <!-- Guía 4 -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-cyan-400 text-base">4. Reglas de Cancelación y Validación de CFDI 4.0</h4>
+                    <p class="text-slate-400">
+                        Antes de deducir una factura o cerrar la nómina del período, es indispensable verificar que el XML cuente con timbre fiscal vigente y cumpla con las reglas de cancelación del SAT:
+                    </p>
+                    <ul class="list-disc pl-5 space-y-1.5 text-slate-400">
+                        <li><strong class="text-slate-200">Motivos de Cancelación:</strong> Clave <code>01</code> (Comprobante emitido con errores con relación, requiere emitir primero el nuevo CFDI), <code>02</code> (Errores sin relación), <code>03</code> (No se llevó a cabo la operación) y <code>04</code> (Operación nominativa relacionada en factura global).</li>
+                        <li><strong class="text-slate-200">Plazo de Cancelación:</strong> Las facturas solo pueden cancelarse dentro del mismo ejercicio fiscal en que se expidieron, siempre que el receptor acepte la cancelación a través de su Buzón Tributario cuando el monto supere los límites establecidos.</li>
+                    </ul>
                 </div>
             </div>
         </article>
-
-        <!-- SECCIÓN DE LAS 3 TARJETAS DE CARACTERÍSTICAS Y PRIVACIDAD -->
-        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
-            <!-- Tarjeta 1 -->
-            <div class="glass-panel rounded-2xl p-6 space-y-3">
-                <div class="flex items-center gap-2.5 text-cyan-400 font-bold text-sm">
-                    <i class="fa-solid fa-lock"></i>
-                    <h4>Procesamiento 100% Local & Privado</h4>
-                </div>
-                <p class="text-xs text-slate-400 leading-relaxed">
-                    Toda la suite fiscal procesa tus XML, TXT y libros de Excel directamente en tu navegador. Los datos contables y de tus trabajadores <strong class="text-slate-200">jamás se envían ni almacenan en servidores externos</strong>.
-                </p>
-            </div>
-
-            <!-- Tarjeta 2 -->
-            <div class="glass-panel rounded-2xl p-6 space-y-3">
-                <div class="flex items-center gap-2.5 text-blue-400 font-bold text-sm">
-                    <i class="fa-solid fa-scale-balanced"></i>
-                    <h4>Normativa SAT, LISR, LFT e IMSS 2026</h4>
-                </div>
-                <p class="text-xs text-slate-400 leading-relaxed">
-                    Cálculos actualizados con las tarifas oficiales de ISR 2026, reglas de retención RESICO/IVA, factores de integración por vacaciones dignas y validación de estructura CFDI 4.0.
-                </p>
-            </div>
-
-            <!-- Tarjeta 3 -->
-            <div class="glass-panel rounded-2xl p-6 space-y-3">
-                <div class="flex items-center gap-2.5 text-emerald-400 font-bold text-sm">
-                    <i class="fa-solid fa-file-export"></i>
-                    <h4>Procesamiento Masivo & PDF / Excel</h4>
-                </div>
-                <p class="text-xs text-slate-400 leading-relaxed">
-                    Automatiza tareas repetitivas cargando lotes completos de facturas o plantillas de Excel y exporta reportes ejecutivos listos para contabilidad en CSV, XLSX o PDF con QR oficial.
-                </p>
-            </div>
-        </section>
 
     </main>
 
     <!-- Footer -->
     <footer class="glass-panel border-t border-slate-800 py-6">
         <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-            <p>© 2026 Tax & Fiscal Tools Pro. Desarrollado para uso libre y privado.</p>
+            <div>
+                <p class="font-semibold text-slate-300">© 2026 Tax & Fiscal Tools Pro — Portal Informativo y Herramientas Fiscales de México.</p>
+                <p class="text-[11px] text-slate-500 mt-0.5">Herramienta independiente de consulta y cálculo local. No somos un sitio gubernamental oficial del SAT.</p>
+            </div>
             <div class="flex flex-wrap items-center justify-center gap-5 font-medium">
                 <a href="https://eduardorito.github.io/lector-xml-sat/" class="hover:text-cyan-400 transition-colors">Lector XML</a>
                 <a href="https://eduardorito.github.io/calculadora-isr/" class="hover:text-cyan-400 transition-colors">Calc. ISR</a>
                 <a href="https://eduardorito.github.io/calculado-nomina.html" class="hover:text-cyan-400 transition-colors">Nómina</a>
                 <a href="https://eduardorito.github.io/retenciones-sat/" class="hover:text-cyan-400 transition-colors">Retenciones</a>
                 <a href="https://eduardorito.github.io/privacidad.html" class="hover:text-cyan-400 transition-colors">Política de Privacidad</a>
-                <a href="https://eduardorito.github.io/contacto.html" class="hover:text-cyan-400 transition-colors">Contacto & Sobre Nosotros</a>
+                <a href="https://eduardorito.github.io/contacto.html" class="hover:text-cyan-400 transition-colors">Contacto</a>
             </div>
         </div>
     </footer>
 
+    <!-- Script de filtrado rápido para el Directorio SAT -->
+    <script>
+        function filtrarOficinasSat() {
+            const input = document.getElementById('filtroEstadoSat');
+            const filter = input.value.toLowerCase();
+            const tbody = document.getElementById('tablaOficinasSat');
+            const rows = tbody.getElementsByTagName('tr');
+
+            for (let i = 0; i < rows.length; i++) {
+                const text = rows[i].textContent || rows[i].innerText;
+                rows[i].style.display = text.toLowerCase().indexOf(filter) > -1 ? '' : 'none';
+            }
+        }
+    </script>
 </body>
 </html>
