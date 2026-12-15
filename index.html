@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portal Fiscal México 2026 | Calculadoras SAT, Directorio de Oficinas y Guías CFDI</title>
-    <meta name="description" content="Portal integral de herramientas fiscales y consulta SAT en México 2026: Lector XML CFDI 4.0, Calculadoras de ISR, Nómina y Retenciones, Directorio de Oficinas SAT, Catálogos Oficiales y Guías de Trámites.">
+    <meta name="description" content="Portal integral de herramientas fiscales y consulta SAT en México 2026: Lector XML CFDI 4.0, Calculadoras de ISR, Nómina, Aguinaldo y Retenciones, Directorio de Oficinas SAT, Catálogos Oficiales y Guías de Trámites.">
     <link rel="canonical" href="https://eduardorito.github.io/">
     
     <!-- Tailwind CSS CDN -->
@@ -112,7 +112,7 @@
             </p>
         </section>
 
-        <!-- SECCIÓN 1: HERRAMIENTAS INTERACTIVAS -->
+        <!-- SECCIÓN 1: HERRAMIENTAS INTERACTIVAS (5 HERRAMIENTAS) -->
         <section id="herramientas" class="space-y-4">
             <div class="flex items-center justify-between border-b border-slate-800 pb-3">
                 <h3 class="text-xl font-bold text-white flex items-center gap-2">
@@ -121,68 +121,84 @@
                 <span class="text-xs text-slate-400 hidden sm:inline">Procesamiento 100% local en tu navegador</span>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
                 <!-- Lector XML SAT -->
-                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-cyan-500/50 transition-all">
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 hover:border-cyan-500/50 transition-all">
                     <div class="space-y-3">
-                        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-2xl border border-cyan-500/20">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl border border-cyan-500/20">
                             <i class="fa-solid fa-file-code"></i>
                         </div>
-                        <h4 class="text-lg font-bold text-white">Lector de Facturas XML & TXT CFDI</h4>
+                        <h4 class="text-base font-bold text-white leading-snug">Lector de Facturas XML & TXT CFDI</h4>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Analiza comprobantes fiscales digitales CFDI 3.3, 4.0 y metadatos masivos TXT del SAT. Visualiza importes, retenciones, impuestos, recibos de nómina y genera versiones en PDF con QR oficial.
+                            Analiza comprobantes fiscales CFDI 3.3, 4.0 y metadatos masivos TXT del SAT. Visualiza impuestos, recibos de nómina y genera versiones en PDF con QR oficial.
                         </p>
                     </div>
-                    <a href="https://eduardorito.github.io/lector-xml-sat/" class="w-full py-3 rounded-xl bg-cyan-500/20 text-cyan-300 font-bold text-xs text-center border border-cyan-500/30 hover:bg-cyan-500/30 transition-all block">
-                        Abrir Lector XML SAT <i class="fa-solid fa-arrow-right ml-1"></i>
+                    <a href="https://eduardorito.github.io/lector-xml-sat/" class="w-full py-2.5 rounded-xl bg-cyan-500/20 text-cyan-300 font-bold text-xs text-center border border-cyan-500/30 hover:bg-cyan-500/30 transition-all block">
+                        Abrir Lector XML <i class="fa-solid fa-arrow-right ml-1"></i>
                     </a>
                 </div>
 
                 <!-- Calculadora ISR -->
-                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-blue-500/50 transition-all">
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 hover:border-blue-500/50 transition-all">
                     <div class="space-y-3">
-                        <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-2xl border border-blue-500/20">
+                        <div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl border border-blue-500/20">
                             <i class="fa-solid fa-calculator"></i>
                         </div>
-                        <h4 class="text-lg font-bold text-white">Calculadora ISR 2026 & Masivo Excel</h4>
+                        <h4 class="text-base font-bold text-white leading-snug">Calculadora ISR 2026 & Masivo Excel</h4>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Determina la retención de Impuesto Sobre la Renta con las tarifas oficiales vigentes LISR 2026. Permite cálculo directo, despeje inverso de Neto a Bruto y procesamiento masivo desde Excel.
+                            Determina la retención de ISR con tarifas vigentes LISR 2026. Permite cálculo directo, despeje inverso de Neto a Bruto y procesamiento masivo desde Excel.
                         </p>
                     </div>
-                    <a href="https://eduardorito.github.io/calculadora-isr/" class="w-full py-3 rounded-xl bg-blue-500/20 text-blue-300 font-bold text-xs text-center border border-blue-500/30 hover:bg-blue-500/30 transition-all block">
-                        Abrir Calculadora ISR <i class="fa-solid fa-arrow-right ml-1"></i>
+                    <a href="https://eduardorito.github.io/calculadora-isr/" class="w-full py-2.5 rounded-xl bg-blue-500/20 text-blue-300 font-bold text-xs text-center border border-blue-500/30 hover:bg-blue-500/30 transition-all block">
+                        Abrir Calc. ISR <i class="fa-solid fa-arrow-right ml-1"></i>
                     </a>
                 </div>
 
                 <!-- Calculadora de Nómina Integral -->
-                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-purple-500/50 transition-all">
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 hover:border-purple-500/50 transition-all">
                     <div class="space-y-3">
-                        <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl border border-purple-500/20">
+                        <div class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl border border-purple-500/20">
                             <i class="fa-solid fa-users-gear"></i>
                         </div>
-                        <h4 class="text-lg font-bold text-white">Calculadora de Nómina Integral</h4>
+                        <h4 class="text-base font-bold text-white leading-snug">Calculadora de Nómina Integral</h4>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Calcula nóminas masivas desde Excel partiendo del SBC hacia SD y Base Gravable. Determina ISR 2026, Subsidio al Empleo, Cuota Obrera IMSS y Sueldo Neto con reporte ejecutivo en PDF.
+                            Calcula nóminas masivas desde Excel partiendo del SBC hacia SD. Determina ISR 2026, Subsidio al Empleo, Cuota Obrera IMSS y Sueldo Neto en PDF.
                         </p>
                     </div>
-                    <a href="https://eduardorito.github.io/calculado-nomina.html" class="w-full py-3 rounded-xl bg-purple-500/20 text-purple-300 font-bold text-xs text-center border border-purple-500/30 hover:bg-purple-500/30 transition-all block">
-                        Abrir Calculadora Nómina <i class="fa-solid fa-arrow-right ml-1"></i>
+                    <a href="https://eduardorito.github.io/calculado-nomina.html" class="w-full py-2.5 rounded-xl bg-purple-500/20 text-purple-300 font-bold text-xs text-center border border-purple-500/30 hover:bg-purple-500/30 transition-all block">
+                        Abrir Nómina <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Calculadora de Aguinaldo 2026 -->
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 hover:border-amber-500/50 transition-all">
+                    <div class="space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl border border-amber-500/20">
+                            <i class="fa-solid fa-gift"></i>
+                        </div>
+                        <h4 class="text-base font-bold text-white leading-snug">Calculadora de Aguinaldo 2026</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Calcula tu aguinaldo completo o proporcional por fecha de ingreso conforme al art. 87 LFT y desglosa el monto exento de ISR (30 UMA = $3,519.30).
+                        </p>
+                    </div>
+                    <a href="https://eduardorito.github.io/calculadora-aguinaldo.html" class="w-full py-2.5 rounded-xl bg-amber-500/20 text-amber-300 font-bold text-xs text-center border border-amber-500/30 hover:bg-amber-500/30 transition-all block">
+                        Abrir Aguinaldo <i class="fa-solid fa-arrow-right ml-1"></i>
                     </a>
                 </div>
 
                 <!-- Calculadora de Retenciones -->
-                <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-emerald-500/50 transition-all">
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 hover:border-emerald-500/50 transition-all">
                     <div class="space-y-3">
-                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-2xl border border-emerald-500/20">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl border border-emerald-500/20">
                             <i class="fa-solid fa-percent"></i>
                         </div>
-                        <h4 class="text-lg font-bold text-white">Calculadora de Retenciones Fiscales</h4>
+                        <h4 class="text-base font-bold text-white leading-snug">Calculadora de Retenciones Fiscales</h4>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Calcula retenciones de ISR e IVA para RESICO, Honorarios, Arrendamiento y Fletes. Permite desglose directo, cálculo inverso desde Neto y procesamiento masivo desde Microsoft Excel.
+                            Calcula retenciones de ISR e IVA para RESICO, Honorarios, Arrendamiento y Fletes. Permite cálculo inverso desde Neto y carga masiva desde Excel.
                         </p>
                     </div>
-                    <a href="https://eduardorito.github.io/retenciones-sat/" class="w-full py-3 rounded-xl bg-emerald-500/20 text-emerald-300 font-bold text-xs text-center border border-emerald-500/30 hover:bg-emerald-500/30 transition-all block">
-                        Abrir Retenciones SAT <i class="fa-solid fa-arrow-right ml-1"></i>
+                    <a href="https://eduardorito.github.io/retenciones-sat/" class="w-full py-2.5 rounded-xl bg-emerald-500/20 text-emerald-300 font-bold text-xs text-center border border-emerald-500/30 hover:bg-emerald-500/30 transition-all block">
+                        Abrir Retenciones <i class="fa-solid fa-arrow-right ml-1"></i>
                     </a>
                 </div>
             </div>
@@ -472,6 +488,7 @@
                 <a href="https://eduardorito.github.io/lector-xml-sat/" class="hover:text-cyan-400 transition-colors">Lector XML</a>
                 <a href="https://eduardorito.github.io/calculadora-isr/" class="hover:text-cyan-400 transition-colors">Calc. ISR</a>
                 <a href="https://eduardorito.github.io/calculado-nomina.html" class="hover:text-cyan-400 transition-colors">Nómina</a>
+                <a href="https://eduardorito.github.io/calculadora-aguinaldo.html" class="hover:text-cyan-400 transition-colors">Aguinaldo</a>
                 <a href="https://eduardorito.github.io/retenciones-sat/" class="hover:text-cyan-400 transition-colors">Retenciones</a>
                 <a href="https://eduardorito.github.io/privacidad.html" class="hover:text-cyan-400 transition-colors">Política de Privacidad</a>
                 <a href="https://eduardorito.github.io/contacto.html" class="hover:text-cyan-400 transition-colors">Contacto</a>
